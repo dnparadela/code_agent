@@ -1,0 +1,13 @@
+# Extensiones de archivos a excluir
+ext:.md
+
+# Directorios a excluir
+#dir:.vscode
+#dir:CopyBooks
+#dir:Mainframe/Printers
+#dir:SampleData
+#dir:bin
+#dir:docs
+
+# Archivos específicos a excluir
+file:.gitignore
